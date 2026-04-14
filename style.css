@@ -1,0 +1,308 @@
+/* 
+   style.css
+   This file contains all the styling rules. 
+   It is linked to the HTML file using the <link> tag in the <head>.
+*/
+
+/* 1. CSS Starter Kit / Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background-color: #f0f2f5; /* Light grey background */
+    color: #050505;
+}
+
+/* 2. Top Navigation Bar (Flexbox) */
+.navbar {
+    position: fixed;
+    top: 0;
+    width: 100%;
+    height: 56px;
+    background-color: white;
+    box-shadow: 0 1px 2px rgba(0,0,0,0.1);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 16px;
+    z-index: 100;
+}
+
+.nav-left, .nav-center, .nav-right {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.logo {
+    width: 40px;
+    height: 40px;
+    background-color: #0866ff;
+    color: white;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-weight: bold;
+    font-size: 24px;
+}
+
+.search-bar input {
+    padding: 10px 16px;
+    border-radius: 20px;
+    border: none;
+    background-color: #f0f2f5;
+    outline: none;
+}
+
+.nav-icon {
+    padding: 0 20px;
+    height: 56px;
+    display: flex;
+    align-items: center;
+    cursor: pointer;
+    color: #65676b;
+    font-weight: bold;
+}
+
+.nav-icon.active {
+    color: #0866ff;
+    border-bottom: 3px solid #0866ff;
+}
+
+.icon-btn {
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    background-color: #e4e6eb;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    cursor: pointer;
+    font-size: 12px;
+}
+
+.profile-pic {
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    background-color: #ccc;
+    object-fit: cover;
+}
+
+.profile-pic.small {
+    width: 32px;
+    height: 32px;
+}
+
+/* 3. Three-Column Layout (Flexbox) */
+.container {
+    display: flex;
+    justify-content: center;
+    margin-top: 56px; /* Push down below navbar */
+    max-width: 1600px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+/* Sidebars */
+.sidebar {
+    width: 280px;
+    padding: 16px;
+    height: calc(100vh - 56px);
+    position: sticky;
+    top: 56px;
+    overflow-y: auto;
+    flex-shrink: 0;
+}
+
+.sidebar ul {
+    list-style: none;
+}
+
+.sidebar li {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 8px;
+    border-radius: 8px;
+    cursor: pointer;
+    font-weight: 500;
+}
+
+.sidebar li:hover {
+    background-color: #e4e6eb;
+}
+
+/* Center Feed */
+.feed {
+    width: 100%;
+    max-width: 500px;
+    padding: 16px;
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+
+/* Cards (Reusable component) */
+.card {
+    background-color: white;
+    border-radius: 8px;
+    box-shadow: 0 1px 2px rgba(0,0,0,0.1);
+    padding: 16px;
+}
+
+/* Create Post */
+.post-input-area {
+    display: flex;
+    gap: 10px;
+    border-bottom: 1px solid #e4e6eb;
+    padding-bottom: 12px;
+    margin-bottom: 12px;
+}
+
+.post-input-area input {
+    flex: 1;
+    border-radius: 20px;
+    border: none;
+    background-color: #f0f2f5;
+    padding: 0 16px;
+    outline: none;
+}
+
+.post-actions {
+    display: flex;
+    justify-content: space-between;
+}
+
+.post-actions button {
+    flex: 1;
+    padding: 8px;
+    border: none;
+    background: transparent;
+    border-radius: 8px;
+    cursor: pointer;
+    color: #65676b;
+    font-weight: 600;
+}
+
+.post-actions button:hover {
+    background-color: #f0f2f5;
+}
+
+/* Sample Post */
+.post-header {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 12px;
+}
+
+.post-info h3 {
+    font-size: 15px;
+}
+
+.post-info span {
+    font-size: 13px;
+    color: #65676b;
+}
+
+.post-content {
+    margin-bottom: 12px;
+}
+
+.post-image {
+    margin: 0 -16px; /* Bleed to edges */
+}
+
+.post-image img {
+    width: 100%;
+    height: 300px;
+    object-fit: cover;
+    display: block;
+}
+
+.post-stats {
+    display: flex;
+    justify-content: space-between;
+    padding: 10px 0;
+    color: #65676b;
+    font-size: 15px;
+    border-bottom: 1px solid #e4e6eb;
+}
+
+.post-buttons {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 4px;
+}
+
+.post-buttons button {
+    flex: 1;
+    padding: 6px;
+    border: none;
+    background: transparent;
+    border-radius: 4px;
+    cursor: pointer;
+    color: #65676b;
+    font-weight: 600;
+}
+
+.post-buttons button:hover {
+    background-color: #f0f2f5;
+}
+
+/* Right Sidebar Specifics */
+.sponsored-ad {
+    display: flex;
+    gap: 12px;
+    margin-top: 12px;
+    cursor: pointer;
+    padding: 8px;
+    border-radius: 8px;
+}
+
+.sponsored-ad:hover {
+    background-color: #e4e6eb;
+}
+
+.ad-img {
+    width: 100px;
+    height: 100px;
+    background-color: #ccc;
+    border-radius: 8px;
+    object-fit: cover;
+}
+
+.sidebar h3 {
+    color: #65676b;
+    font-size: 15px;
+    margin-top: 16px;
+    margin-bottom: 8px;
+}
+
+hr {
+    border: none;
+    border-top: 1px solid #ced0d4;
+    margin: 16px 0;
+}
+
+/* Responsive Design */
+@media (max-width: 900px) {
+    .right-sidebar {
+        display: none;
+    }
+}
+
+@media (max-width: 600px) {
+    .left-sidebar {
+        display: none;
+    }
+    .nav-center {
+        display: none;
+    }
+}

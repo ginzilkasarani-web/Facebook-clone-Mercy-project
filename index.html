@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Facebook Clone - Pure HTML & CSS</title>
+    
+    <!-- THIS IS HOW YOU LINK CSS TO HTML -->
+    <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+    <!-- Top Navigation Bar -->
+    <nav class="navbar">
+        <div class="nav-left">
+            <div class="logo">f</div>
+            <div class="search-bar">
+                <input type="text" placeholder="Search Facebook">
+            </div>
+        </div>
+        <div class="nav-center">
+            <div class="nav-icon active">Home</div>
+            <div class="nav-icon">Watch</div>
+            <div class="nav-icon">Marketplace</div>
+            <div class="nav-icon">Groups</div>
+        </div>
+        <div class="nav-right">
+            <div class="icon-btn">Menu</div>
+            <div class="icon-btn">Msg</div>
+            <div class="icon-btn">Notif</div>
+            <img src="https://picsum.photos/seed/user1/40/40" alt="Profile" class="profile-pic" referrerPolicy="no-referrer">
+        </div>
+    </nav>
+
+    <!-- Main Content (Three Columns) -->
+    <main class="container">
+        
+        <!-- 1. Left Sidebar -->
+        <aside class="sidebar left-sidebar">
+            <ul>
+                <li><img src="https://picsum.photos/seed/user1/32/32" alt="Profile" class="profile-pic small" referrerPolicy="no-referrer"> John Doe</li>
+                <li>Friends</li>
+                <li>Groups</li>
+                <li>Marketplace</li>
+                <li>Watch</li>
+            </ul>
+        </aside>
+
+        <!-- 2. Center News Feed -->
+        <section class="feed">
+            <!-- Create Post Box -->
+            <div class="card create-post">
+                <div class="post-input-area">
+                    <img src="https://picsum.photos/seed/user1/32/32" alt="Profile" class="profile-pic small" referrerPolicy="no-referrer">
+                    <input type="text" placeholder="What's on your mind, John?">
+                </div>
+                <div class="post-actions">
+                    <button>Live Video</button>
+                    <button>Photo/video</button>
+                    <button>Feeling/activity</button>
+                </div>
+            </div>
+
+            <!-- Sample Post -->
+            <div class="card post">
+                <div class="post-header">
+                    <img src="https://picsum.photos/seed/user2/32/32" alt="Jane Smith" class="profile-pic small" referrerPolicy="no-referrer">
+                    <div class="post-info">
+                        <h3>Jane Smith</h3>
+                        <span>2 hours ago</span>
+                    </div>
+                </div>
+                <div class="post-content">
+                    <p>Just finished building my first HTML and CSS project! It's a static clone of the Facebook homepage. Learning Flexbox and Grid was challenging but so rewarding. 🚀💻</p>
+                </div>
+                <div class="post-image">
+                    <img src="https://picsum.photos/seed/workspace/600/300" alt="Post Image" referrerPolicy="no-referrer">
+                </div>
+                <div class="post-stats">
+                    <span>124 Likes</span>
+                    <span>12 Comments</span>
+                </div>
+                <div class="post-buttons">
+                    <button>Like</button>
+                    <button>Comment</button>
+                    <button>Share</button>
+                </div>
+            </div>
+        </section>
+
+        <!-- 3. Right Sidebar -->
+        <aside class="sidebar right-sidebar">
+            <h3>Sponsored</h3>
+            <div class="sponsored-ad">
+                <img src="https://picsum.photos/seed/coding/100/100" alt="Ad" class="ad-img" referrerPolicy="no-referrer">
+                <div class="ad-text">
+                    <h4>Learn Web Development</h4>
+                    <p>example.com</p>
+                </div>
+            </div>
+            <hr>
+            <h3>Contacts</h3>
+            <ul>
+                <li><img src="https://picsum.photos/seed/friend1/32/32" alt="Friend 1" class="profile-pic small" referrerPolicy="no-referrer"> Friend 1</li>
+                <li><img src="https://picsum.photos/seed/friend2/32/32" alt="Friend 2" class="profile-pic small" referrerPolicy="no-referrer"> Friend 2</li>
+                <li><img src="https://picsum.photos/seed/friend3/32/32" alt="Friend 3" class="profile-pic small" referrerPolicy="no-referrer"> Friend 3</li>
+            </ul>
+        </aside>
+        
+    </main>
+</body>
+</html>
+
